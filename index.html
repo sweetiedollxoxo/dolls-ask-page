@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>strawpage ask</title>
+    <link
+      crossorigin="anonymous"
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Sniglet:wght@400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      crossorigin="anonymous"
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+    />
+    <style>
+      :root {
+        --text-color: #ff91bd;
+        --box-bg-color: #ffe6f0;
+        --white: #ffffff;
+        --polka-bg-color: #ffe1ed;
+        --polka-dot: #fff1f4;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        padding: 20px;
+        background: #fff;
+        font-family: "Sniglet", "Fredoka", sans-serif;
+        color: var(--text-color);
+      }
+
+      .frame {
+        width: 100%;
+        max-width: 480px;
+        display: grid;
+        place-items: center;
+        padding: 56px 40px;
+        background-color: var(--polka-bg-color);
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' fill='%23fff1f4'%3E%3Ccircle cx='32' cy='32' r='12.85'/%3E%3Ccircle cx='0' cy='0' r='12.85'/%3E%3Ccircle cx='64' cy='0' r='12.85'/%3E%3Ccircle cx='0' cy='64' r='12.85'/%3E%3Ccircle cx='64' cy='64' r='12.85'/%3E%3C/svg%3E");
+        background-size: 64px 64px;
+        background-position: center;
+      }
+
+      .download {
+        font: inherit;
+        font-size: 16px;
+        color: #fff;
+        background: var(--text-color);
+        border: 3px solid #ffc3d8;
+        border-radius: 13px;
+        padding: 8px 16px;
+        cursor: pointer;
+      }
+
+      .ask {
+        position: relative;
+        width: 100%;
+        max-width: 386px;
+        background: var(--white);
+        border: 2px solid var(--text-color);
+        border-radius: 20px;
+      }
+
+      .bow {
+        position: absolute;
+        top: -22px;
+        right: -18px;
+        width: 60px;
+        transform: rotate(18deg);
+        pointer-events: none;
+      }
+
+      .ask-header,
+      .ask-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 0 11px;
+        font-size: 16px;
+      }
+
+      .ask-header {
+        height: 36px;
+        border-bottom: 2px solid var(--text-color);
+      }
+
+      .dots {
+        display: flex;
+        gap: 5px;
+      }
+
+      .dots span {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--text-color);
+      }
+
+      .ask-body {
+        padding: 26px 25px 24px;
+        text-align: center;
+      }
+
+      .ask-prompt {
+        margin: 0 0 18px;
+        font-family: "Sniglet", "Fredoka", sans-serif;
+        font-size: 18px;
+        font-weight: 400;
+      }
+
+      .message-wrap {
+        position: relative;
+      }
+
+      .ask-message {
+        margin: 0;
+        padding: 14px 48px;
+        background: var(--box-bg-color);
+        border-radius: 10px;
+        font-size: 14px;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+        line-height: 1.2;
+        text-align: center;
+        min-height: calc(1lh + 28px);
+        outline: none;
+        cursor: text;
+      }
+
+      .ask-footer {
+        height: 42px;
+        border-top: 2px solid var(--text-color);
+      }
+
+      .ask-icons {
+        display: flex;
+        gap: 14px;
+        font-size: 20px;
+      }
+      .lace {
+        position: absolute;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="frame">
+      <article class="ask">
+        <canvas class="lace" aria-hidden="true"></canvas>
+        <header class="ask-header">
+          <div class="dots" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <span>~ sweetiedollxoxo.straw.page</span>
+        </header>
+
+        <div class="ask-body">
+          <p class="ask-prompt">꒰ ❝ # ... 💌 ς(◕u◕✿)っ ♡ ! ໒꒱ ❞</p>
+          <div class="message-wrap">
+            <img
+              class="bow"
+              crossorigin="anonymous"
+              onerror="this.onerror=null; this.removeAttribute('crossorigin'); this.src=this.src"
+              src="https://file.garden/Z48EmHj5okOfzdFf/Doll%20%E2%99%A1%20site%20stuff/bow_sticker.png"
+              alt=""
+            />
+            <p
+              class="ask-message"
+              contenteditable="plaintext-only"
+              spellcheck="false"
+              role="textbox"
+              aria-multiline="true"
+              aria-label="ask message"
+            >
+              Episode 5 was SO good
+            </p>
+          </div>
+        </div>
+
+        <footer class="ask-footer">
+          <span>6 seconds ago</span>
+          <div class="ask-icons">
+            <i class="fa-brands fa-twitter" role="img" aria-label="twitter"></i>
+            <i
+              class="fa-solid fa-face-angry"
+              role="img"
+              aria-label="angry face"
+            ></i>
+            <i class="fa-solid fa-flag" role="img" aria-label="flag"></i>
+            <i class="fa-solid fa-trash-can" role="img" aria-label="delete"></i>
+          </div>
+        </footer>
+      </article>
+    </div>
+
+    <button class="download" type="button">download</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.13/dist/html-to-image.js"></script>
+    <script>
+      // remove spaces added around the message when the code gets reformatted
+      const message = document.querySelector(".ask-message");
+      message.textContent = message.textContent.trim();
+
+      const LACE = 28; // lace thickness
+      const BORDER = 2; // same as the .ask border
+      const base = "https://file.garden/Z48EmHj5okOfzdFf/strawpage%20asks/";
+      const box = document.querySelector(".ask");
+      const canvas = document.querySelector(".lace");
+      const ctx = canvas.getContext("2d");
+      const topLace = new Image();
+      const bottomLace = new Image();
+
+      function draw() {
+        if (!topLace.naturalWidth || !bottomLace.naturalWidth) return;
+        const w = box.offsetWidth,
+          h = box.offsetHeight;
+        const r = parseFloat(getComputedStyle(box).borderTopLeftRadius);
+        const W = w + LACE * 2,
+          H = h + LACE * 2;
+        const dpr = window.devicePixelRatio || 1;
+        canvas.width = W * dpr;
+        canvas.height = H * dpr;
+        canvas.style.width = W + "px";
+        canvas.style.height = H + "px";
+        canvas.style.left = canvas.style.top = -(LACE + BORDER) + "px";
+        ctx.setTransform(dpr, 0, 0, dpr, LACE * dpr, LACE * dpr);
+
+        let travelled = 0;
+
+        // one thin slice of lace at point (x, y), turned to face outward
+        function slice(img, x, y, angle, isBottom) {
+          const scale = LACE / img.naturalHeight;
+          const sw = 1 / scale;
+          let sx = (travelled / scale) % (img.naturalWidth - sw);
+          ctx.save();
+          ctx.translate(x, y);
+          if (isBottom) {
+            sx = img.naturalWidth - sw - sx;
+            ctx.rotate(angle - Math.PI);
+            ctx.drawImage(img, sx, 0, sw, img.naturalHeight, -1, 0, 2, LACE);
+          } else {
+            ctx.rotate(angle);
+            ctx.drawImage(
+              img,
+              sx,
+              0,
+              sw,
+              img.naturalHeight,
+              -1,
+              -LACE,
+              2,
+              LACE
+            );
+          }
+          ctx.restore();
+          travelled++;
+        }
+
+        function side(img, x1, y1, x2, y2, angle, isBottom) {
+          const length = Math.hypot(x2 - x1, y2 - y1);
+          for (let d = 0; d < length; d++) {
+            const t = d / length;
+            slice(img, x1 + (x2 - x1) * t, y1 + (y2 - y1) * t, angle, isBottom);
+          }
+        }
+
+        function corner(img, cx, cy, start, isBottom) {
+          const steps = Math.ceil(((r + LACE / 2) * Math.PI) / 2);
+          for (let i = 0; i < steps; i++) {
+            const a = start + (Math.PI / 2) * (i / steps);
+            slice(
+              img,
+              cx + r * Math.cos(a),
+              cy + r * Math.sin(a),
+              a + Math.PI / 2,
+              isBottom
+            );
+          }
+        }
+
+        const P = Math.PI;
+        side(topLace, r, 0, w - r, 0, 0);
+        corner(topLace, w - r, r, -P / 2);
+        side(topLace, w, r, w, h - r, P / 2);
+        corner(bottomLace, w - r, h - r, 0, true);
+        side(bottomLace, w - r, h, r, h, P, true);
+        corner(bottomLace, r, h - r, P / 2, true);
+        side(topLace, 0, h - r, 0, r, -P / 2);
+        corner(topLace, r, r, P);
+      }
+
+      topLace.onload = bottomLace.onload = draw;
+      function load(img, url) {
+        img.crossOrigin = "anonymous";
+        // if the host refuses, still show the lace (it just can't be saved)
+        img.onerror = () => {
+          img.onerror = null;
+          img.removeAttribute("crossorigin");
+          img.src = url;
+        };
+        img.src = url;
+      }
+      load(topLace, base + "lace2.png");
+      load(bottomLace, base + "lace1.png");
+      new ResizeObserver(draw).observe(box);
+
+      const button = document.querySelector(".download");
+      button.addEventListener("click", async () => {
+        try {
+          await document.fonts.ready;
+          const frame = document.querySelector(".frame");
+          const options = {
+            pixelRatio: 3,
+            fontEmbedCSS: await htmlToImage.getFontEmbedCSS(frame),
+          };
+          await htmlToImage.toPng(frame, options); // warm-up: some browsers miss fonts the first time
+          const url = await htmlToImage.toPng(frame, options);
+          const link = document.createElement("a");
+          link.href = url;
+          link.download = "ask.png";
+          link.click();
+        } catch (error) {
+          console.error(error);
+          button.textContent = "couldn't save, check the console";
+        }
+      });
+    </script>
+  </body>
+</html>
